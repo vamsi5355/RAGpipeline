@@ -1,0 +1,7 @@
+pdfplumber
+sentence-transformers
+chromadb
+openai
+python-dotenv
+fastapi
+google-generativeai
